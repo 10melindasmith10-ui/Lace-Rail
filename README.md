@@ -1,12 +1,12 @@
-# Lace Rail
+# Lace Rail V2
 
-Practice score 64.6 (5/5 cities)
+Practice score 53.2 (5/5 cities)
 
-The algorithm connects density peaks with a minimum spanning tree and adds loops to shorten journeys and protect vulnerable branches. It trims or swaps expensive links and extends feeders where they serve the most new residents per kilometre.
+The algorithm joins population peaks with a minimum spanning tree and adds loops to reduce detours and limit single points of failure. It reroutes expensive links, bends track towards residents and compares six layouts including short branches that can serve multiple neighbourhoods.
 
-The biggest saving came from stopping loop construction once detour and vulnerable track targets were both met.
+Adapting coverage targets to population concentration helped cut the most track in Warsaw, from 429.7 to 314.9 km compared with V1.
 
-Likely failure case: dispersed suburbs with an unusually extensive existing railway may fall below the required coverage.
+Cities with better existing coverage or redundancy than the estimates may fail a service test.
 
 ## Run
 
